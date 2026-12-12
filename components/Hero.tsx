@@ -3,9 +3,7 @@ import { useEffect, useRef } from "react";
 
 const ROLES = [
   "Full Stack Developer",
-  "Mobile App Developer",
-  "Software Developer",
-  "Graphic Designer",
+  "Software & Mobile App Developer",
 ];
 
 export default function Hero() {
@@ -54,7 +52,6 @@ export default function Hero() {
           className="absolute inset-0 w-full h-full object-cover object-[74%_8%] md:object-[center_8%] brightness-[1.05] contrast-[1.05] scale-[1.0]"
         />
 
-        {/* LEFT SIDE ZYADA BLUR - Ye naya lagaya hai */}
         <div className="absolute inset-y-0 left-0 w-[75%] md:w-[55%] backdrop-blur-[7px] [mask-image:linear-gradient(to_right,black_0%,black_55%,transparent_100%)] pointer-events-none" />
         <div className="absolute inset-y-0 left-0 w-[75%] md:w-[55%] bg-gradient-to-r from-[#020A1A]/95 via-[#020A1A]/70 to-transparent pointer-events-none" />
 
@@ -82,7 +79,7 @@ export default function Hero() {
           </p>
 
           <p className="text-[15px] md:text-[16px] text-zinc-100 leading-snug mt-1 max-w-[280px] md:max-w-[540px] [text-shadow:0_2px_8px_rgba(0,0,0,0.9)]">
-            I Build Websites &amp; Mobile Apps That Help Businesses Go Digital. I Build Smart Software That Solves Real Business Problems — Clean, Fast &amp; User-First Solutions.
+            I Build Websites &amp; Mobile Apps That Help Businesses Go Digital. I Build Smart Software That Solves Real Business Problems, Clean, Fast &amp; User-First Solutions.
           </p>
 
           <div className="flex gap-2.5 mt-4 flex-wrap">

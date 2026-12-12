@@ -10,12 +10,11 @@ export default function Testimonials() {
       </div>
       <p className="text-zinc-400 text-sm md:text-base mt-2">Verified reviews from Google</p>
 
-      {/* Live Google Reviews - Elfsight */}
-      <div className="mt-6 bg-white rounded-[22px] p-2 md:p-4">
-        <div className="elfsight-app-a7cf0e3b-863c-462c-946d-5fef10d2afa0" data-elfsight-app-lazy></div>
+      <div className="mt-6 bg-white rounded-[22px] p-2 md:p-4 min-h-[300px]">
+        <div className="elfsight-app-a7cf0e3b-863c-462c-946d-5fef10d2afa0"></div>
       </div>
 
-      <Script src="https://elfsightcdn.com/platform.js" strategy="lazyOnload" />
+      <Script src="https://elfsightcdn.com/platform.js" strategy="afterInteractive" />
     </section>
   );
 }
