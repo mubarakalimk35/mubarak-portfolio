@@ -11,10 +11,10 @@ export default function Testimonials() {
       <p className="text-zinc-400 text-sm md:text-base mt-2">Verified reviews from Google</p>
 
       <div className="mt-6 bg-white rounded-[22px] p-2 md:p-4 min-h-[300px]">
-        <div className="elfsight-app-a7cf0e3b-863c-462c-946d-5fef10d2afa0"></div>
+        <div data-reviewgrid="727a341a-83f5-4f31-b251-fc8cf583c1bb"></div>
       </div>
 
-      <Script src="https://elfsightcdn.com/platform.js" strategy="afterInteractive" />
+      <Script src="https://reviewswidget.app/embed.js" strategy="afterInteractive" />
     </section>
   );
 }
