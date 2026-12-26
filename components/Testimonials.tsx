@@ -10,7 +10,7 @@ export default function Testimonials() {
       </div>
       <p className="text-zinc-400 text-sm md:text-base mt-2">Verified reviews from Google</p>
 
-      <div className="mt-6 bg-white rounded-[22px] p-2 md:p-4 min-h-[300px]">
+      <div className="mt-6 bg-white rounded-[22px] p-2 md:p-4">
         <div data-reviewgrid="727a341a-83f5-4f31-b251-fc8cf583c1bb"></div>
       </div>
 
